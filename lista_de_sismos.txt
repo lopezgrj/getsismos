@@ -12947,3 +12947,4 @@
 26/11/28 22:24:25 13.582 -91.463  32 4.0 C  45 Km al sur de Tecojate, Guatemala
 26/11/29 00:00:50 12.479 -87.959  25 3.8 A  56 Km al suroeste de Punta Cosigüina, Nicaragua
 26/11/29 00:00:50 12.438 -87.989  28 3.8 C  62 Km al suroeste de Punta Cosigüina, Nicaragua
+26/11/29 00:53:24 13.255 -89.935  25 2.8 C  39 Km al sur de Acajutla, El Salvador
