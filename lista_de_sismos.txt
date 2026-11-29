@@ -12944,3 +12944,4 @@
 26/11/28 21:39:30 13.620 -91.448  35 4.6 C  41 Km al sur de Tecojate, Guatemala
 26/11/28 22:05:44 13.817 -92.014  33 3.4 C  50 Km al suroeste de Tulate, Guatemala
 26/11/28 22:10:25 13.697 -91.412  19 3.1 C  31 Km al sur de Tecojate, Guatemala
+26/11/28 22:24:25 13.582 -91.463  32 4.0 C  45 Km al sur de Tecojate, Guatemala
