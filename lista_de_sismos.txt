@@ -12963,3 +12963,4 @@
 26/11/29 08:20:39 12.911 -88.989  37 3.2 C  42 Km al suroeste de Delta del Rio Lempa, El Salvador
 26/11/29 10:46:43 12.610 -88.616  25 3.3 C  75 Km al sur de Delta del Rio Lempa, El Salvador
 26/11/29 12:24:18 12.430 -87.675  25 2.6 C  42 Km al suroeste de Jiquilillo, Nicaragua
+26/11/29 13:32:41  7.583 -80.418   1 4.6 C  18 Km al sureste de Llano de Piedras, Panamá
