@@ -12960,3 +12960,4 @@
 26/11/29 03:34:08 14.208 -90.121  25 1.9 A  21 Km al norte de Cuilapa, Guatemala
 26/11/29 03:34:07 14.332 -90.123  13 2.2 C  20 Km al norte de Cuilapa, Guatemala
 26/11/29 07:05:03 12.962 -89.118  32 3.5 C  45 Km al suroeste de Delta del Rio Lempa, El Salvador
+26/11/29 08:20:39 12.911 -88.989  37 3.2 C  42 Km al suroeste de Delta del Rio Lempa, El Salvador
