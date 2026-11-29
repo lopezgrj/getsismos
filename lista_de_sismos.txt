@@ -12940,3 +12940,4 @@
 26/11/28 17:58:18 14.326 -90.570   6 2.7 C  23 Km al norte de Escuintla, Guatemala
 26/11/28 19:39:25 11.261 -86.064  84 3.2 C  15 Km al sur de El Gigante, Tola, Nicaragua
 26/11/28 21:23:33 12.836 -88.927  21 3.8 C  48 Km al sur de Delta del Rio Lempa, El Salvador
+26/11/28 21:39:30 13.620 -91.448  35 4.5 C  41 Km al sur de Tecojate, Guatemala
