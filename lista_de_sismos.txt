@@ -12965,3 +12965,5 @@
 26/11/29 12:24:18 12.430 -87.675  25 2.6 C  42 Km al suroeste de Jiquilillo, Nicaragua
 26/11/29 13:32:41  7.583 -80.418   1 4.6 C  18 Km al sureste de Llano de Piedras, Panamá
 26/11/29 17:31:29 14.102 -89.855   5 3.5 C  20 Km al norte de Ahuachapan, El Salvador
+26/11/29 17:36:26 14.091 -89.860   8 2.7 C  19 Km al norte de Ahuachapan, El Salvador
+26/11/29 17:42:29 10.957 -86.419  18 2.7 C  52 Km al oeste de Caba Santa Elena, Costa Rica
