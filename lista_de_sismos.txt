@@ -12987,3 +12987,5 @@
 26/11/30 07:36:00 16.649 -93.607 128 6.5 C  54 Km al oeste de Chiapas, México
 26/11/30 07:36:01 16.554 -93.561 131 6.5 C  53 Km al suroeste de Chiapas, México
 26/11/30 13:09:08 13.022 -89.502  28 3.1 C  55 Km al sur de La Libertad, El Salvador
+26/11/30 13:09:08 13.022 -89.509  28 3.1 C  55 Km al sur de La Libertad, El Salvador
+26/11/30 13:34:35 13.574 -91.158  20 2.8 C  40 Km al sur de San Jose, Guatemala
