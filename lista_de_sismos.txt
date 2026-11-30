@@ -12975,3 +12975,4 @@
 26/11/30 00:46:04  8.227 -82.864  13 2.1 C   5 Km al sur de Puerto Armuelles, Panamá
 26/11/30 04:13:47 14.226 -90.557  18 2.0 A  26 Km al norte de Escuintla, Guatemala
 26/11/30 04:13:42 14.055 -90.932  26 2.9 C  27 Km al noreste de Sipacate, Guatemala
+26/11/30 07:36:00 16.465 -93.715  20 6.2 C  60 Km al norte de Puerto Arista, México
