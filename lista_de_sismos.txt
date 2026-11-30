@@ -12982,3 +12982,4 @@
 26/11/30 07:58:19 16.070 -93.614  92 2.8 C  22 Km al norte de Cayetano, México
 26/11/30 07:48:36 15.838 -93.959  47 3.2 C  19 Km al suroeste de Puerto Arista, México
 26/11/30 09:50:25 14.196 -91.699  52 5.3 C   5 Km al norte de Tulate, Guatemala
+26/11/30 09:50:25 14.193 -91.693  51 5.3 C   5 Km al noreste de Tulate, Guatemala
