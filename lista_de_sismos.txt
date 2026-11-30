@@ -12973,3 +12973,4 @@
 26/11/29 19:49:09  6.268 -82.674  10 4.8 C 147 Km al suroeste de Isla Jicarón, Panamá
 26/11/29 20:44:17 13.741 -92.333  10 3.3 C  76 Km al suroeste de Champerico, Guatemala
 26/11/30 00:46:04  8.227 -82.864  13 2.1 C   5 Km al sur de Puerto Armuelles, Panamá
+26/11/30 04:13:47 14.226 -90.557  18 2.0 A  26 Km al norte de Escuintla, Guatemala
