@@ -12983,3 +12983,4 @@
 26/11/30 07:48:36 15.838 -93.959  47 3.2 C  19 Km al suroeste de Puerto Arista, México
 26/11/30 09:50:25 14.196 -91.699  52 5.3 C   5 Km al norte de Tulate, Guatemala
 26/11/30 09:50:25 14.193 -91.693  51 5.3 C   5 Km al noreste de Tulate, Guatemala
+26/11/30 07:50:59 16.365 -93.859  83 3.7 C  48 Km al norte de Puerto Arista, México
