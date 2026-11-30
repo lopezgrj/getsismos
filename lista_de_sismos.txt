@@ -12980,3 +12980,4 @@
 26/11/30 09:02:50 11.473 -86.630  31 3.2 C  35 Km al suroeste de Casares, Nicaragua
 26/11/30 07:51:13 12.099 -87.031  73 2.8 C  29 Km al sur de Las Penitas, Nicaragua
 26/11/30 07:58:19 16.070 -93.614  92 2.8 C  22 Km al norte de Cayetano, México
+26/11/30 07:48:36 15.838 -93.959  47 3.2 C  19 Km al suroeste de Puerto Arista, México
