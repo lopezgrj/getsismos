@@ -12971,3 +12971,4 @@
 26/11/29 17:53:44 12.314 -87.325  52 2.7 C  26 Km al suroeste de Corinto, Nicaragua
 26/11/29 17:53:44 12.285 -87.361  47 2.9 C  31 Km al suroeste de Corinto, Nicaragua
 26/11/29 19:49:09  6.268 -82.674  10 4.8 C 147 Km al suroeste de Isla Jicarón, Panamá
+26/11/29 20:44:17 13.741 -92.333  10 3.3 C  76 Km al suroeste de Champerico, Guatemala
