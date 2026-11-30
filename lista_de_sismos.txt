@@ -12976,3 +12976,5 @@
 26/11/30 04:13:47 14.226 -90.557  18 2.0 A  26 Km al norte de Escuintla, Guatemala
 26/11/30 04:13:42 14.055 -90.932  26 2.9 C  27 Km al noreste de Sipacate, Guatemala
 26/11/30 07:36:00 16.465 -93.715  20 6.2 C  60 Km al norte de Puerto Arista, México
+26/11/30 07:36:00 16.355 -93.702 108 6.6 C  48 Km al norte de Puerto Arista, México
+26/11/30 09:02:50 11.473 -86.630  31 3.2 C  35 Km al suroeste de Casares, Nicaragua
