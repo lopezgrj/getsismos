@@ -12969,3 +12969,4 @@
 26/11/29 17:42:29 10.957 -86.419  18 2.7 C  52 Km al oeste de Caba Santa Elena, Costa Rica
 26/11/29 17:45:21 10.984 -86.488  18 2.5 C  60 Km al oeste de Caba Santa Elena, Costa Rica
 26/11/29 17:53:44 12.314 -87.325  52 2.7 C  26 Km al suroeste de Corinto, Nicaragua
+26/11/29 17:53:44 12.285 -87.361  47 2.9 C  31 Km al suroeste de Corinto, Nicaragua
