@@ -13009,3 +13009,4 @@
 26/12/01 10:20:04 14.376 -90.103   5 2.3 C  24 Km al noreste de Cuilapa, Guatemala
 26/12/01 10:27:51 13.189 -89.614  26 3.3 C  45 Km al suroeste de La Libertad, El Salvador
 26/12/01 10:30:36  9.451 -84.289  16 3.9 C  14 Km al oeste de Puerto Quepos, Costa Rica
+26/12/01 10:51:59 10.669 -84.800 122 3.2 C  51 Km al sur de San Carlos, Nicaragua
