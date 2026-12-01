@@ -12995,3 +12995,4 @@
 26/11/30 17:29:12 14.068 -91.892  55 3.6 C  22 Km al suroeste de Tulate, Guatemala
 26/11/30 20:27:44 14.051 -91.911  41 3.1 C  25 Km al suroeste de Tulate, Guatemala
 26/11/30 22:00:48 13.224 -90.078  27 3.5 C  49 Km al suroeste de Acajutla, El Salvador
+26/11/30 23:32:49 12.624 -88.266  29 2.4 C  63 Km al sur de Playa El Cuco, El Salvador
