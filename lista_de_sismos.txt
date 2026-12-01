@@ -13000,3 +13000,4 @@
 26/12/01 02:24:46 13.256 -89.873  23 2.5 C  37 Km al sur de Acajutla, El Salvador
 26/12/01 02:29:35 13.309 -90.087  21 2.7 C  42 Km al suroeste de Acajutla, El Salvador
 26/12/01 02:24:47 13.280 -89.855  26 2.6 C  34 Km al sur de Acajutla, El Salvador
+26/11/30 07:36:01 16.554 -93.561 131 6.9 C  53 Km al suroeste de Chiapas, México
