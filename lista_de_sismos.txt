@@ -13014,3 +13014,4 @@
 26/12/01 13:36:57 15.022 -93.056  43 3.7 C  48 Km al sur de Mapastepec, México
 26/12/01 13:37:17 11.042 -87.079  19 3.0 C 102 Km al suroeste de Pochomil, Nicaragua
 26/12/01 14:22:35 13.022 -89.025  31 3.7 C  34 Km al suroeste de Delta del Rio Lempa, El Salvador
+26/12/01 14:22:35 13.018 -89.017  37 3.7 C  33 Km al suroeste de Delta del Rio Lempa, El Salvador
