@@ -13006,3 +13006,6 @@
 26/11/30 23:32:48 12.607 -88.260  25 2.3 C  65 Km al sur de Playa El Cuco, El Salvador
 26/12/01 09:24:40 13.271 -90.123  27 3.1 C  47 Km al suroeste de Acajutla, El Salvador
 26/12/01 09:27:17  5.147 -76.304  64 4.3 A 146 Km al suroeste de Medellin, Colombia
+26/12/01 10:20:04 14.376 -90.103   5 2.3 C  24 Km al noreste de Cuilapa, Guatemala
+26/12/01 10:27:51 13.189 -89.614  26 3.3 C  45 Km al suroeste de La Libertad, El Salvador
+26/12/01 10:30:36  9.451 -84.289  16 3.9 C  14 Km al oeste de Puerto Quepos, Costa Rica
