@@ -13033,3 +13033,4 @@
 26/12/02 12:14:22 13.578 -90.808  26 3.2 C  41 Km al sur de Iztapa, Guatemala
 26/12/02 13:22:37 12.491 -87.070 145 2.6 C  12 Km al sureste de El Realejo, Nicaragua
 26/12/02 13:22:37 12.497 -87.062 145 2.8 C  12 Km al sureste de El Realejo, Nicaragua
+26/12/02 14:53:38 14.372 -90.108   4 2.4 C  24 Km al noreste de Cuilapa, Guatemala
