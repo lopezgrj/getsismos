@@ -13020,3 +13020,9 @@
 26/12/01 22:19:35 12.479 -89.573   3 3.6 C 115 Km al sur de La Libertad, El Salvador
 26/12/02 02:11:50  7.622 -80.522   4 4.4 C   6 Km al sureste de Llano de Piedras, Panamá
 26/12/02 02:35:35 13.454 -89.974  54 2.5 C  22 Km al suroeste de Acajutla, El Salvador
+26/12/02 05:25:01 12.885 -89.587  11 3.2 C  72 Km al suroeste de La Libertad, El Salvador
+26/12/02 05:51:15 12.980 -89.534  26 3.2 C  60 Km al sur de La Libertad, El Salvador
+26/12/02 06:59:04  8.410 -83.053   4 3.8 C  16 Km al oeste de Laurel, Costa Rica
+26/12/02 08:00:33 10.643 -86.968  14 3.2 C 113 Km al oeste de Rosario, Costa Rica
+26/12/02 09:00:51 13.995 -88.657   5 3.1 A  14 Km al norte de Sensuntepeque, El Salvador
+26/12/02 09:30:18 14.066 -91.813  39 3.6 C  15 Km al suroeste de Tulate, Guatemala
