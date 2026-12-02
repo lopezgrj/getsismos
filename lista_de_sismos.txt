@@ -13017,3 +13017,4 @@
 26/12/01 14:22:35 13.018 -89.017  37 3.7 C  33 Km al suroeste de Delta del Rio Lempa, El Salvador
 26/12/01 19:27:25 13.096 -90.078   7 2.8 C  61 Km al suroeste de Acajutla, El Salvador
 26/12/01 19:30:32 14.380 -90.105   4 2.2 C  24 Km al noreste de Cuilapa, Guatemala
+26/12/01 22:19:35 12.479 -89.573   3 3.6 C 115 Km al sur de La Libertad, El Salvador
