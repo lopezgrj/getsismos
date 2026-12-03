@@ -13051,3 +13051,4 @@
 26/12/03 08:44:14 13.746 -91.188  23 3.4 C  20 Km al sur de San Jose, Guatemala
 26/12/03 08:51:58 13.075 -87.990  35 3.3 A  15 Km al sureste de Intipucá, El Salvador
 26/12/03 09:02:58 11.284 -85.665 209 3.4 C  14 Km al sureste de La Virgen, Nicaragua
+26/12/03 10:39:31 10.322 -86.274   5 3.8 C  31 Km al oeste de Rosario, Costa Rica
