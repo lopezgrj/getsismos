@@ -13048,3 +13048,5 @@
 26/12/03 06:42:25 12.697 -86.962   5 1.8 C   4 Km al norte de Volcán San Cristóbal, Nicaragua
 26/12/03 08:44:13 13.733 -91.179  20 3.4 C  22 Km al sur de San Jose, Guatemala
 26/12/03 08:51:58 13.075 -87.990  35 3.1 A  15 Km al sureste de Intipucá, El Salvador
+26/12/03 08:44:14 13.746 -91.188  23 3.4 C  20 Km al sur de San Jose, Guatemala
+26/12/03 08:51:58 13.075 -87.990  35 3.3 A  15 Km al sureste de Intipucá, El Salvador
