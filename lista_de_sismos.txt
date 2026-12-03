@@ -13041,3 +13041,4 @@
 26/12/02 20:36:09 14.087 -92.997  11 3.7 C  96 Km al suroeste de El Gancho México
 26/12/02 19:02:27 14.702 -92.730  42 4.9 C  53 Km al oeste de El Gancho México
 26/12/02 21:03:44 12.184 -87.327  32 2.3 C  38 Km al suroeste de Poneloya, Nicaragua
+26/12/02 22:08:13 12.989 -89.591  18 3.0 C  62 Km al suroeste de La Libertad, El Salvador
