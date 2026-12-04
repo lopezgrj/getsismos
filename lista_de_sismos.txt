@@ -13059,3 +13059,4 @@
 26/12/03 22:59:12 11.296 -86.783  25 3.1 C  60 Km al suroeste de Casares, Nicaragua
 26/12/03 23:26:34  8.167 -82.697  12 2.5 C  18 Km al sur de Desembocadura de Río Chiriqui Viejo, Panamá
 26/12/04 00:12:20  7.465 -80.547   3 4.0 C  13 Km al noroeste de Tonosí, Panamá
+26/12/04 01:34:04 13.563 -90.051  82 2.4 A  24 Km al oeste de Acajutla, El Salvador
