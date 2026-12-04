@@ -13070,3 +13070,5 @@
 26/12/04 06:36:47 13.186 -90.071  22 3.8 C  52 Km al suroeste de Acajutla, El Salvador
 26/12/04 06:36:46 13.144 -90.096  22 3.8 C  57 Km al suroeste de Acajutla, El Salvador
 26/12/04 08:44:40 13.927 -91.946  35 3.0 C  36 Km al suroeste de Tulate, Guatemala
+26/12/04 08:44:40 13.934 -91.981  41 3.3 C  38 Km al suroeste de Tulate, Guatemala
+26/12/04 09:48:03 13.623 -90.885  30 3.5 C  39 Km al suroeste de Iztapa, Guatemala
