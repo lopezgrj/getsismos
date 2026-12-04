@@ -13064,3 +13064,5 @@
 26/12/04 02:28:10 11.452 -86.891  26 3.6 C  55 Km al suroeste de Pochomil, Nicaragua
 26/12/04 03:57:44  8.256 -82.818  15 2.8 C   5 Km al norte de Puerto Armuelles, Panamá
 26/12/04 04:32:38  8.245 -82.791  19 2.2 A   7 Km al sur de Manglares de Majagual, Panamá
+26/12/04 04:02:22  8.465 -83.279  14 2.3 C  26 Km al norte de Playa Madrigal, Costa Rica
+26/12/04 04:32:38  8.274 -82.824  16 2.1 C   4 Km al norte de Puerto Armuelles, Panamá
