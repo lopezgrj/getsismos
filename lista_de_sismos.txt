@@ -13061,3 +13061,4 @@
 26/12/04 00:12:20  7.465 -80.547   3 4.0 C  13 Km al noroeste de Tonosí, Panamá
 26/12/04 01:34:04 13.563 -90.051  82 2.4 A  24 Km al oeste de Acajutla, El Salvador
 26/12/04 01:34:03 13.579 -90.022  72 2.1 C  21 Km al oeste de Acajutla, El Salvador
+26/12/04 02:28:10 11.452 -86.891  26 3.6 C  55 Km al suroeste de Pochomil, Nicaragua
