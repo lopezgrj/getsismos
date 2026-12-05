@@ -13095,3 +13095,4 @@
 26/12/05 02:57:05  7.533 -80.510   5 4.5 A  15 Km al sur de Llano de Piedras, Panamá
 26/12/05 02:57:05  7.523 -80.490   1 4.4 C  14 Km al noroeste de Tonosí, Panamá
 26/12/05 03:30:10 14.440 -90.312   2 3.7 C  18 Km al norte de Cuilapa, Guatemala
+26/12/05 04:40:54 15.476 -94.595   1 5.4 C  98 Km al suroeste de Puerto Arista, México
