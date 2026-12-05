@@ -13085,3 +13085,4 @@
 26/12/04 19:26:48 13.327 -92.144  19 3.9 C 103 Km al suroeste de Tulate, Guatemala
 26/12/04 20:15:57 13.361 -90.023  27 2.8 C  33 Km al suroeste de Acajutla, El Salvador
 26/12/04 21:55:42 13.064 -91.007   9 3.5 C  97 Km al sur de Sipacate, Guatemala
+26/12/04 22:26:27  8.557 -83.149  21 2.1 C  29 Km al noroeste de Laurel, Costa Rica
