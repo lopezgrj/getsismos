@@ -13101,3 +13101,4 @@
 26/12/05 06:20:40 14.442 -90.312   3 3.5 C  18 Km al norte de Cuilapa, Guatemala
 26/12/05 06:29:47 14.107 -91.617  32 3.9 C  12 Km al sureste de Tulate, Guatemala
 26/12/05 10:30:46 13.146 -90.051   9 2.7 C  55 Km al suroeste de Acajutla, El Salvador
+26/12/05 10:36:17 13.067 -90.037  11 3.2 C  62 Km al sur de Acajutla, El Salvador
