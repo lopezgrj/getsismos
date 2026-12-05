@@ -13104,3 +13104,4 @@
 26/12/05 10:36:17 13.067 -90.037  11 3.2 C  62 Km al sur de Acajutla, El Salvador
 26/12/05 13:36:22 14.789 -89.990  13 3.1 A   9 Km al sur de El Progreso, Guatemala
 26/12/05 13:36:29 14.445 -90.326   3 2.3 C  19 Km al norte de Cuilapa, Guatemala
+26/12/05 13:36:28 14.435 -90.339   4 2.7 C  18 Km al norte de Cuilapa, Guatemala
