@@ -13093,3 +13093,4 @@
 26/12/05 01:58:21 12.668 -87.992  29 2.7 C  42 Km al suroeste de Punta Cosigüina, Nicaragua
 26/12/05 02:31:18 15.060 -89.545   1 2.7 C  11 Km al norte de Zacapa, Guatemala
 26/12/05 02:57:05  7.533 -80.510   5 4.5 A  15 Km al sur de Llano de Piedras, Panamá
+26/12/05 02:57:05  7.523 -80.490   1 4.4 C  14 Km al noroeste de Tonosí, Panamá
