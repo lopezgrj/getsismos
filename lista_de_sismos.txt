@@ -13077,3 +13077,6 @@
 26/12/04 17:45:02 13.224 -91.011  10 3.9 C  80 Km al sur de Sipacate, Guatemala
 26/12/04 18:20:36 11.454 -85.871 174 3.3 C   5 Km al noroeste de Rivas, Nicaragua
 26/12/04 18:47:53 14.433 -90.323   5 2.8 C  17 Km al norte de Cuilapa, Guatemala
+26/12/04 18:47:29 14.433 -90.316   2 3.1 C  17 Km al norte de Cuilapa, Guatemala
+26/12/04 18:55:55 14.104 -90.009 190 2.6 C  24 Km al suroeste de Jutiapa, Guatemala
+26/12/04 18:59:48 13.178 -91.018   3 3.2 C  85 Km al sur de Sipacate, Guatemala
