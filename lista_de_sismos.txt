@@ -13082,3 +13082,4 @@
 26/12/04 18:59:48 13.178 -91.018   3 3.2 C  85 Km al sur de Sipacate, Guatemala
 26/12/04 14:53:17 13.226 -90.014  26 3.7 C  45 Km al suroeste de Acajutla, El Salvador
 26/12/04 18:55:56 13.198 -91.024   5 2.9 C  82 Km al sur de Sipacate, Guatemala
+26/12/04 19:26:48 13.327 -92.144  19 3.9 C 103 Km al suroeste de Tulate, Guatemala
