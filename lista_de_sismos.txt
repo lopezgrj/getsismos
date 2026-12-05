@@ -13089,3 +13089,4 @@
 26/12/04 22:49:56 14.363 -90.087   5 2.7 A  23 Km al noroeste de Jutiapa, Guatemala
 26/12/04 22:49:56 14.359 -90.083   1 2.7 C  22 Km al oeste de Jutiapa, Guatemala
 26/12/05 00:48:55 13.246 -88.199   9 1.5 C  12 Km al noroeste de Playa El Cuco, El Salvador
+26/12/05 00:48:54 13.246 -88.197  10 1.4 C  12 Km al noroeste de Playa El Cuco, El Salvador
