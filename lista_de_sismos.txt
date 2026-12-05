@@ -13097,3 +13097,4 @@
 26/12/05 03:30:10 14.440 -90.312   2 3.7 C  18 Km al norte de Cuilapa, Guatemala
 26/12/05 04:40:54 15.476 -94.595   1 5.4 C  98 Km al suroeste de Puerto Arista, México
 26/12/05 04:40:54 15.366 -94.597   1 5.4 C 105 Km al suroeste de Puerto Arista, México
+26/12/05 06:20:40 14.437 -90.303   5 3.4 A  18 Km al norte de Cuilapa, Guatemala
