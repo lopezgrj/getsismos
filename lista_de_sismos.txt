@@ -13118,3 +13118,5 @@
 26/12/06 13:21:54 18.095 -76.077   3 4.5 C  77 Km al norte de Kingston, Jamaica
 26/12/06 15:58:13 13.824 -91.450  41 3.6 C  19 Km al suroeste de Tecojate, Guatemala
 26/12/06 16:47:10  8.247 -83.097  14 3.0 C  26 Km al oeste de Puerto Armuelles, Panamá
+26/12/06 17:12:39  9.068 -82.665  19 2.6 C  23 Km al noreste de La Tigra, Costa Rica
+26/12/06 17:19:00  9.150 -82.588   3 2.4 C  33 Km al norte de Cerro Punta, Panamá
