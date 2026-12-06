@@ -13106,3 +13106,4 @@
 26/12/05 13:36:29 14.445 -90.326   3 2.3 C  19 Km al norte de Cuilapa, Guatemala
 26/12/05 13:36:28 14.435 -90.339   4 2.7 C  18 Km al norte de Cuilapa, Guatemala
 26/12/05 15:12:04 11.504 -86.429  61 2.4 C  17 Km al suroeste de Huehuete, Nicaragua
+26/12/05 18:54:25 13.157 -89.864  19 2.9 C  48 Km al sur de Acajutla, El Salvador
