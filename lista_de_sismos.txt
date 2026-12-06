@@ -13117,3 +13117,4 @@
 26/12/06 13:42:46  7.883 -82.690   5 3.2 C  31 Km al sureste de Limones, Distrito Barú, Panamá
 26/12/06 13:21:54 18.095 -76.077   3 4.5 C  77 Km al norte de Kingston, Jamaica
 26/12/06 15:58:13 13.824 -91.450  41 3.6 C  19 Km al suroeste de Tecojate, Guatemala
+26/12/06 16:47:10  8.247 -83.097  14 3.0 C  26 Km al oeste de Puerto Armuelles, Panamá
