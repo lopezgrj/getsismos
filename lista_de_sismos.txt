@@ -13108,3 +13108,4 @@
 26/12/05 15:12:04 11.504 -86.429  61 2.4 C  17 Km al suroeste de Huehuete, Nicaragua
 26/12/05 18:54:25 13.157 -89.864  19 2.9 C  48 Km al sur de Acajutla, El Salvador
 26/12/06 02:05:17 13.296 -89.972  26 2.6 C  36 Km al suroeste de Acajutla, El Salvador
+26/12/06 03:59:57  8.761 -83.360  25 2.4 A  39 Km al noreste de Playa Madrigal, Costa Rica
