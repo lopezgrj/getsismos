@@ -13135,3 +13135,4 @@
 26/12/07 07:10:21 13.144 -89.543  26 3.5 C  45 Km al suroeste de La Libertad, El Salvador
 26/12/07 08:38:23 12.744 -89.099  10 3.2 C  64 Km al suroeste de Delta del Rio Lempa, El Salvador
 26/12/07 08:38:23 12.750 -89.108  11 3.2 C  64 Km al suroeste de Delta del Rio Lempa, El Salvador
+26/12/07 13:06:18 10.371 -85.107  38 3.0 C  47 Km al sureste de Liberia, Costa Rica
