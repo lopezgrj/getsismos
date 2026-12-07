@@ -13133,3 +13133,4 @@
 26/12/07 04:06:01  7.831 -82.807   7 3.4 C  31 Km al sur de Limones, Distrito Barú, Panamá
 26/12/07 04:06:01  7.861 -82.789   6 3.4 C  28 Km al sur de Limones, Distrito Barú, Panamá
 26/12/07 07:10:21 13.144 -89.543  26 3.5 C  45 Km al suroeste de La Libertad, El Salvador
+26/12/07 08:38:23 12.744 -89.099  10 3.2 C  64 Km al suroeste de Delta del Rio Lempa, El Salvador
