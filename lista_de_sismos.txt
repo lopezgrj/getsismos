@@ -13129,3 +13129,4 @@
 26/12/06 23:32:36  8.754 -83.441  12 2.9 C  35 Km al norte de Playa Madrigal, Costa Rica
 26/12/07 00:28:56  9.614 -85.073   4 2.8 C  45 Km al oeste de Herradura, Costa Rica
 26/12/07 00:28:56  9.615 -85.074   4 2.8 C  45 Km al oeste de Herradura, Costa Rica
+26/12/07 02:07:55 11.626 -87.183  15 2.1 C  71 Km al suroeste de El Transito, Nicaragua
