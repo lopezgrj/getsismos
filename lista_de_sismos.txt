@@ -13124,3 +13124,4 @@
 26/12/06 18:42:05  7.848 -81.887  11 3.4 C  27 Km al noroeste de Isla de Coiba, Panamá
 26/12/06 19:08:45 15.662 -91.974 209 4.5 A  66 Km al noroeste de Huehuetenango, Guatemala
 26/12/06 19:08:44 15.650 -92.052 214 4.8 C  72 Km al noroeste de Huehuetenango, Guatemala
+26/12/06 22:47:44  8.288 -82.757  18 2.5 C   4 Km al sureste de Manglares de Majagual, Panamá
