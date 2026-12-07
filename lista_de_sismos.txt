@@ -13139,3 +13139,4 @@
 26/12/07 15:58:56 13.077 -87.773 146 3.3 C  19 Km al noroeste de Punta Ñata, Chinandega, Nicaragua
 26/12/07 16:45:27  7.689 -80.505  10 4.6 C   7 Km al noreste de Llano de Piedras, Panamá
 26/12/07 16:45:27  7.690 -80.467  10 4.5 C  11 Km al sureste de Macaracas, Panamá
+26/12/07 17:25:37 13.602 -88.695  12 2.8 C  11 Km al sureste de San Vicente, El Salvador
