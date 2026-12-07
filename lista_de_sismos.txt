@@ -13122,3 +13122,4 @@
 26/12/06 17:19:00  9.150 -82.588   3 2.4 C  33 Km al norte de Cerro Punta, Panamá
 26/12/06 18:22:05 12.875 -88.936  40 2.9 C  44 Km al sur de Delta del Rio Lempa, El Salvador
 26/12/06 18:42:05  7.848 -81.887  11 3.4 C  27 Km al noroeste de Isla de Coiba, Panamá
+26/12/06 19:08:45 15.662 -91.974 209 4.5 A  66 Km al noroeste de Huehuetenango, Guatemala
