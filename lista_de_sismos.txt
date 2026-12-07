@@ -13120,3 +13120,4 @@
 26/12/06 16:47:10  8.247 -83.097  14 3.0 C  26 Km al oeste de Puerto Armuelles, Panamá
 26/12/06 17:12:39  9.068 -82.665  19 2.6 C  23 Km al noreste de La Tigra, Costa Rica
 26/12/06 17:19:00  9.150 -82.588   3 2.4 C  33 Km al norte de Cerro Punta, Panamá
+26/12/06 18:22:05 12.875 -88.936  40 2.9 C  44 Km al sur de Delta del Rio Lempa, El Salvador
