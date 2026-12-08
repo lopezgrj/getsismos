@@ -13143,3 +13143,4 @@
 26/12/07 18:39:45 13.163 -89.943  23 2.9 C  49 Km al sur de Acajutla, El Salvador
 26/12/07 19:51:54 12.031 -86.201   8 2.5 C   1 Km al noreste de Ticuantepe, Nicaragua
 26/12/07 19:51:54 12.027 -86.205   9 2.5 C   1 Km al norte de Ticuantepe, Nicaragua
+26/12/07 22:19:18 10.394 -84.486  84 3.1 C  44 Km al noroeste de Vara Blanca, Costa Rica
