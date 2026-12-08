@@ -13146,3 +13146,4 @@
 26/12/07 22:19:18 10.394 -84.486  84 3.1 C  44 Km al noroeste de Vara Blanca, Costa Rica
 26/12/08 00:28:01 12.990 -90.412  10 3.2 C  92 Km al suroeste de Acajutla, El Salvador
 26/12/08 04:59:53 12.776 -88.727  21 3.5 A  54 Km al sur de Delta del Rio Lempa, El Salvador
+26/12/08 04:59:52 12.792 -88.721  23 3.5 C  53 Km al sur de Delta del Rio Lempa, El Salvador
