@@ -13160,3 +13160,4 @@
 26/12/09 02:46:59  8.693 -82.823  17 1.8 C   8 Km al oeste de Salitral, Panamá
 26/12/09 04:57:06 14.269 -93.298  15 4.2 C 117 Km al oeste de El Gancho México
 26/12/09 09:50:35 10.285 -84.905   4 2.9 C  35 Km al norte de Puntarenas, Costa Rica
+26/12/09 10:25:21 11.657 -87.194  34 3.1 C  69 Km al suroeste de El Transito, Nicaragua
