@@ -13170,3 +13170,4 @@
 26/12/09 21:50:15 13.098 -89.564  21 3.5 C  50 Km al suroeste de La Libertad, El Salvador
 26/12/09 22:21:32  7.574 -80.504   5 3.9 C  12 Km al sureste de Llano de Piedras, Panamá
 26/12/09 22:37:21 14.457 -90.315   4 1.9 C  20 Km al norte de Cuilapa, Guatemala
+26/12/09 23:14:28  8.766 -83.029  27 2.0 C  30 Km al suroeste de La Tigra, Costa Rica
