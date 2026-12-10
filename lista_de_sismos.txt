@@ -13182,3 +13182,4 @@
 26/12/10 12:05:18 12.116 -87.480  32 3.4 C  54 Km al suroeste de Corinto, Nicaragua
 26/12/10 13:37:03 12.665 -88.354  30 3.2 C  62 Km al suroeste de Playa El Cuco, El Salvador
 26/12/10 15:04:28 11.727 -87.337  22 2.9 C  78 Km al suroeste de El Transito, Nicaragua
+26/12/10 15:59:37 14.076 -91.436  56 3.5 C  10 Km al norte de El Semillero, Guatemala
