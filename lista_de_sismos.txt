@@ -13165,3 +13165,4 @@
 26/12/09 18:51:42 14.382 -90.102   4 3.0 C  25 Km al noreste de Cuilapa, Guatemala
 26/12/09 19:56:05 12.199 -86.875 108 2.4 C  12 Km al oeste de Puerto Sandino, Nicaragua
 26/12/09 20:06:39 10.110 -84.424  54 4.7 C  24 Km al norte de Picagres, Mora, Costa Rica
+26/12/09 20:42:14 14.445 -92.423  45 3.8 C  22 Km al suroeste de El Gancho México
