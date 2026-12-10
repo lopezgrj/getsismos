@@ -13166,3 +13166,5 @@
 26/12/09 19:56:05 12.199 -86.875 108 2.4 C  12 Km al oeste de Puerto Sandino, Nicaragua
 26/12/09 20:06:39 10.110 -84.424  54 4.7 C  24 Km al norte de Picagres, Mora, Costa Rica
 26/12/09 20:42:14 14.445 -92.423  45 3.8 C  22 Km al suroeste de El Gancho México
+26/12/09 20:42:14 14.445 -92.423  45 3.9 C  22 Km al suroeste de El Gancho México
+26/12/09 21:50:15 13.098 -89.564  21 3.5 C  50 Km al suroeste de La Libertad, El Salvador
