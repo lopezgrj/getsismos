@@ -13164,3 +13164,4 @@
 26/12/09 14:48:06 13.048 -90.381  27 3.2 C  85 Km al suroeste de Acajutla, El Salvador
 26/12/09 18:51:42 14.382 -90.102   4 3.0 C  25 Km al noreste de Cuilapa, Guatemala
 26/12/09 19:56:05 12.199 -86.875 108 2.4 C  12 Km al oeste de Puerto Sandino, Nicaragua
+26/12/09 20:06:39 10.110 -84.424  54 4.7 C  24 Km al norte de Picagres, Mora, Costa Rica
