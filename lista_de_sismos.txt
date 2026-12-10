@@ -13179,3 +13179,4 @@
 26/12/10 07:39:14 11.764 -86.258 146 2.5 C  10 Km al sur de Diriamba, Nicaragua
 26/12/10 07:39:14 11.779 -86.284 144 2.4 C  10 Km al suroeste de Diriamba, Nicaragua
 26/12/10 07:39:14 11.789 -86.274 144 2.4 C   8 Km al suroeste de Diriamba, Nicaragua
+26/12/10 12:05:18 12.116 -87.480  32 3.4 C  54 Km al suroeste de Corinto, Nicaragua
