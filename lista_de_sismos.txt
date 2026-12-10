@@ -13177,3 +13177,4 @@
 26/12/10 04:47:41  7.533 -80.106   1 4.8 C  32 Km al sureste de Las Tablas, Panamá
 26/12/10 04:47:41  7.566 -80.177   1 4.8 C  25 Km al sureste de Las Tablas, Panamá
 26/12/10 07:39:14 11.764 -86.258 146 2.5 C  10 Km al sur de Diriamba, Nicaragua
+26/12/10 07:39:14 11.779 -86.284 144 2.4 C  10 Km al suroeste de Diriamba, Nicaragua
