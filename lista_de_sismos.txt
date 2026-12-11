@@ -13203,3 +13203,4 @@
 26/12/10 21:21:28 14.756 -92.174  77 2.9 C  19 Km al sureste de Tapachula, México
 26/12/11 08:30:07 12.992 -88.761  49 2.9 C  30 Km al sur de Delta del Rio Lempa, El Salvador
 26/12/11 11:09:40  8.633 -83.299  24 2.1 C  31 Km al noreste de Playa Madrigal, Costa Rica
+26/12/11 12:27:48  8.795 -82.889  24 2.2 C  16 Km al suroeste de La Tigra, Costa Rica
