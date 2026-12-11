@@ -13191,3 +13191,4 @@
 26/12/10 21:40:07 12.773 -90.328  19 3.6 C 105 Km al suroeste de Acajutla, El Salvador
 26/12/10 22:52:11  9.250 -83.784   6 2.6 C   8 Km al norte de Dominical, Costa Rica
 26/12/11 01:20:58  7.911 -80.518   5 4.1 A  12 Km al suroeste de Chitré, Panamá
+26/12/11 01:20:56  7.645 -80.466   1 4.4 C  11 Km al norte de Llano de Piedras, Panamá
