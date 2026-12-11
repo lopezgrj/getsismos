@@ -13186,3 +13186,4 @@
 26/12/10 19:22:45  7.842 -82.864  11 2.9 C  29 Km al sur de Limones, Distrito Barú, Panamá
 26/12/10 20:11:19 10.855 -86.841  10 3.3 C  97 Km al oeste de Caba Santa Elena, Costa Rica
 26/12/10 20:14:34 10.785 -86.731  10 3.4 C  86 Km al oeste de Caba Santa Elena, Costa Rica
+26/12/10 20:33:27 13.967 -91.449  61 3.4 C  10 Km al oeste de Tecojate, Guatemala
