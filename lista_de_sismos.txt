@@ -13183,3 +13183,4 @@
 26/12/10 13:37:03 12.665 -88.354  30 3.2 C  62 Km al suroeste de Playa El Cuco, El Salvador
 26/12/10 15:04:28 11.727 -87.337  22 2.9 C  78 Km al suroeste de El Transito, Nicaragua
 26/12/10 15:59:37 14.076 -91.436  56 3.5 C  10 Km al norte de El Semillero, Guatemala
+26/12/10 19:22:45  7.842 -82.864  11 2.9 C  29 Km al sur de Limones, Distrito Barú, Panamá
