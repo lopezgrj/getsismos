@@ -13194,3 +13194,4 @@
 26/12/11 01:20:56  7.645 -80.466   1 4.4 C  11 Km al norte de Llano de Piedras, Panamá
 26/12/11 01:42:14  7.620 -80.423   1 4.7 C  16 Km al norte de Llano de Piedras, Panamá
 26/12/11 02:05:00 13.225 -87.870   2 2.6 C  12 Km al sur de La Union, El Salvador
+26/12/11 02:49:31 10.605 -86.072  26 3.7 A  33 Km al norte de Rosario, Costa Rica
