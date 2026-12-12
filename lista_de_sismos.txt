@@ -13206,3 +13206,4 @@
 26/12/11 12:27:48  8.795 -82.889  24 2.2 C  16 Km al suroeste de La Tigra, Costa Rica
 26/12/11 14:32:01  9.669 -84.853  11 3.5 C  21 Km al oeste de Herradura, Costa Rica
 26/12/10 15:04:28 11.678 -87.332  28 2.9 C  80 Km al suroeste de El Transito, Nicaragua
+26/12/11 18:54:24 13.172 -89.261  49 3.1 C  35 Km al sur de La Libertad, El Salvador
