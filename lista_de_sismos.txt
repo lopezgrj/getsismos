@@ -13213,3 +13213,4 @@
 26/12/11 23:17:40 14.148 -91.508  55 3.9 A  12 Km al norte de El Semillero, Guatemala
 26/12/11 23:17:38 14.120 -91.561  35 4.0 C   9 Km al noroeste de El Semillero, Guatemala
 26/12/12 01:46:44 15.434 -90.659   3 4.0 C  31 Km al oeste de Coban, Guatemala
+26/12/12 01:59:21 15.776 -94.116  64 5.3 C  37 Km al suroeste de Puerto Arista, México
