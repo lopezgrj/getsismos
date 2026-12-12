@@ -13211,3 +13211,4 @@
 26/12/11 22:04:53 13.109 -90.039  13 3.0 C  58 Km al suroeste de Acajutla, El Salvador
 26/12/11 22:50:45 13.199 -89.316  37 3.2 C  32 Km al sur de La Libertad, El Salvador
 26/12/11 23:17:40 14.148 -91.508  55 3.9 A  12 Km al norte de El Semillero, Guatemala
+26/12/11 23:17:38 14.120 -91.561  35 4.0 C   9 Km al noroeste de El Semillero, Guatemala
