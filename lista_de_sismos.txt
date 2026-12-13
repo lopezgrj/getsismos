@@ -13232,3 +13232,4 @@
 26/12/13 07:30:14  9.828 -84.187  49 3.5 C  11 Km al suroeste de Escazú, Costa Rica
 26/12/13 07:30:14  9.828 -84.187  49 3.2 C  11 Km al suroeste de Escazú, Costa Rica
 26/12/13 09:43:07 12.751 -87.345 166 2.2 C  11 Km al norte de Jiquilillo, Nicaragua
+26/12/13 10:55:04  8.596 -82.322   3 3.6 C  22 Km al noreste de Chiriqui, Panamá
