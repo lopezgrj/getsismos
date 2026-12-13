@@ -13221,3 +13221,5 @@
 26/12/12 10:44:01 12.821 -88.948  17 3.0 C  50 Km al sur de Delta del Rio Lempa, El Salvador
 26/12/12 16:44:04 11.407 -86.931  26 3.3 C  62 Km al suroeste de Pochomil, Nicaragua
 26/12/12 17:08:14 13.838 -86.240  13 3.4 A  15 Km al suroeste de Jalapa, Nueva Segovia, Nicaragua
+26/12/12 17:09:38 13.149 -89.824  18 3.0 C  49 Km al sur de Acajutla, El Salvador
+26/12/12 19:15:14 13.297 -89.573  41 3.0 C  34 Km al suroeste de La Libertad, El Salvador
