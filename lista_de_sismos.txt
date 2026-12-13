@@ -13228,3 +13228,4 @@
 26/12/13 01:57:20 13.599 -88.581   5 3.9 C   6 Km al oeste de Vista Hermosa, El Salvador
 26/12/13 03:42:01 14.521 -92.316  60 4.4 A   8 Km al suroeste de El Gancho México
 26/12/13 03:42:01 14.521 -92.316  60 4.3 A   8 Km al suroeste de El Gancho México
+26/12/13 03:41:59 14.435 -92.418  50 4.0 C  23 Km al suroeste de El Gancho México
