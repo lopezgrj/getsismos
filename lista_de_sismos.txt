@@ -13225,3 +13225,4 @@
 26/12/12 19:15:14 13.297 -89.573  41 3.0 C  34 Km al suroeste de La Libertad, El Salvador
 26/12/12 19:57:51 14.734 -90.111  17 3.0 C  17 Km al noroeste de Jalapa, Guatemala
 26/12/13 01:47:46 17.174 -94.861 126 4.4 C 117 Km al norte de Salina Cruz, México
+26/12/13 01:57:20 13.599 -88.581   5 3.9 C   6 Km al oeste de Vista Hermosa, El Salvador
