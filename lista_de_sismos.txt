@@ -13230,3 +13230,5 @@
 26/12/13 03:42:01 14.521 -92.316  60 4.3 A   8 Km al suroeste de El Gancho México
 26/12/13 03:41:59 14.435 -92.418  50 4.0 C  23 Km al suroeste de El Gancho México
 26/12/13 07:30:14  9.828 -84.187  49 3.5 C  11 Km al suroeste de Escazú, Costa Rica
+26/12/13 07:30:14  9.828 -84.187  49 3.2 C  11 Km al suroeste de Escazú, Costa Rica
+26/12/13 09:43:07 12.751 -87.345 166 2.2 C  11 Km al norte de Jiquilillo, Nicaragua
