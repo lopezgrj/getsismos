@@ -13239,3 +13239,4 @@
 26/12/13 16:09:51 15.965 -96.473  10 5.6 C  33 Km al norte de Puerto Ángel, México
 26/12/13 17:28:09 14.402 -91.798  50 3.3 C  17 Km al noreste de Champerico, Guatemala
 26/12/13 19:43:32 14.333 -92.349  28 3.7 C  26 Km al suroeste de San Marcos, Guatemala
+26/12/13 21:20:53 10.099 -83.651   5 3.0 C  40 Km al suroeste de Parismina, Costa Rica
