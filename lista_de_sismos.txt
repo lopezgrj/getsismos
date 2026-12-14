@@ -13240,3 +13240,10 @@
 26/12/13 17:28:09 14.402 -91.798  50 3.3 C  17 Km al noreste de Champerico, Guatemala
 26/12/13 19:43:32 14.333 -92.349  28 3.7 C  26 Km al suroeste de San Marcos, Guatemala
 26/12/13 21:20:53 10.099 -83.651   5 3.0 C  40 Km al suroeste de Parismina, Costa Rica
+26/12/14 03:10:52  8.041 -82.750   3 2.6 C  14 Km al sureste de Limones, Distrito Barú, Panamá
+26/12/14 04:29:36 13.186 -91.605  13 3.5 C  92 Km al sur de Tecojate, Guatemala
+26/12/14 06:36:06 13.149 -89.736  20 3.7 C  50 Km al sur de Acajutla, El Salvador
+26/12/14 09:36:56 13.858 -91.506  38 3.7 C  20 Km al suroeste de Tecojate, Guatemala
+26/12/14 09:37:45 10.122 -84.131  64 2.8 C   5 Km al sureste de Vara Blanca, Costa Rica
+26/12/14 10:00:53 14.085 -91.439  68 3.8 C  11 Km al noreste de El Semillero, Guatemala
+26/12/14 11:23:12 12.901 -88.812  40 3.2 C  39 Km al sur de Delta del Rio Lempa, El Salvador
