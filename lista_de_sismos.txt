@@ -13261,3 +13261,4 @@
 26/12/15 05:02:48  7.737 -82.866  16 3.8 C  40 Km al norte de Limones, Distrito Barú, Panamá
 26/12/15 06:29:44 12.527 -90.257  14 3.3 C 127 Km al sur de Acajutla, El Salvador
 26/12/15 06:36:27  8.625 -83.861  30 3.1 C  43 Km al noroeste de Playa Madrigal, Costa Rica
+26/12/15 07:25:43 15.860 -94.935  10 3.9 C  46 Km al sureste de Salina Cruz, México
