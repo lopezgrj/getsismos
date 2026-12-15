@@ -13262,3 +13262,4 @@
 26/12/15 06:29:44 12.527 -90.257  14 3.3 C 127 Km al sur de Acajutla, El Salvador
 26/12/15 06:36:27  8.625 -83.861  30 3.1 C  43 Km al noroeste de Playa Madrigal, Costa Rica
 26/12/15 07:25:43 15.860 -94.935  10 3.9 C  46 Km al sureste de Salina Cruz, México
+26/12/15 07:34:12  7.836 -80.675   2 3.4 C  18 Km al noroeste de Macaracas, Panamá
