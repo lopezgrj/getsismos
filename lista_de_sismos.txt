@@ -13256,3 +13256,4 @@
 26/12/15 01:01:27 14.444 -88.485   4 3.7 C  19 Km al sureste de Gracias, Lempira, Honduras
 26/12/15 01:33:26 14.449 -88.489   2 2.5 C  18 Km al sureste de Gracias, Lempira, Honduras
 26/12/15 01:47:28 12.531 -87.997  26 2.4 C  54 Km al suroeste de Punta Cosigüina, Nicaragua
+26/12/15 04:21:02 10.652 -83.130   5 3.7 C  46 Km al noreste de Parismina, Costa Rica
