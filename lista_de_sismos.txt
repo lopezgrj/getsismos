@@ -13266,3 +13266,4 @@
 26/12/15 07:34:12  7.836 -80.675   2 3.3 C  18 Km al noroeste de Macaracas, Panamá
 26/12/15 10:12:06  7.617 -80.543   3 3.9 C   5 Km al sureste de Llano de Piedras, Panamá
 26/12/15 10:14:45 13.298 -89.632  36 2.7 C  39 Km al sureste de Acajutla, El Salvador
+26/12/15 13:05:46  9.063 -82.214   4 4.3 C  31 Km al sur de Bocas del Toro, Panamá
