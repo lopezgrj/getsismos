@@ -13248,3 +13248,4 @@
 26/12/14 10:00:53 14.085 -91.439  68 3.8 C  11 Km al noreste de El Semillero, Guatemala
 26/12/14 11:23:12 12.901 -88.812  40 3.2 C  39 Km al sur de Delta del Rio Lempa, El Salvador
 26/12/14 16:58:21  8.990 -82.186  10 3.2 C  39 Km al sur de Bocas del Toro, Panamá
+26/12/14 18:24:08 13.690 -89.189 139 2.8 C   5 Km al suroeste de San Salvador, El Salvador
