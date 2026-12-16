@@ -13277,3 +13277,5 @@
 26/12/16 05:01:28  9.111 -82.531  12 2.8 C  29 Km al norte de Cerro Punta, Panamá
 26/12/16 09:05:20 12.298 -84.405   4 1.5 C  53 Km al noreste de La Gateada, Nicaragua
 26/12/16 09:25:52 13.017 -88.986  53 3.5 A  32 Km al suroeste de Delta del Rio Lempa, El Salvador
+26/12/16 09:25:50 12.867 -89.021  40 3.6 C  48 Km al suroeste de Delta del Rio Lempa, El Salvador
+26/12/16 09:40:49 14.568 -92.444  48 4.4 C  20 Km al oeste de El Gancho México
