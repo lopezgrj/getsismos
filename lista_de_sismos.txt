@@ -13282,3 +13282,4 @@
 26/12/16 10:39:13  9.050 -82.259  10 3.4 C  32 Km al sur de Bocas del Toro, Panamá
 26/12/16 13:28:40 12.143 -87.267  40 2.1 C  36 Km al suroeste de Poneloya, Nicaragua
 26/12/16 14:44:46 13.172 -89.351  32 3.2 C  35 Km al sur de La Libertad, El Salvador
+26/12/16 16:24:43 12.161 -88.047  28 2.6 C  90 Km al suroeste de Mechapa, Chinandega, Nicaragua
