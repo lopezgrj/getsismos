@@ -13283,3 +13283,5 @@
 26/12/16 13:28:40 12.143 -87.267  40 2.1 C  36 Km al suroeste de Poneloya, Nicaragua
 26/12/16 14:44:46 13.172 -89.351  32 3.2 C  35 Km al sur de La Libertad, El Salvador
 26/12/16 16:24:43 12.161 -88.047  28 2.6 C  90 Km al suroeste de Mechapa, Chinandega, Nicaragua
+26/12/16 17:23:48 13.493 -88.508   8 2.3 C  12 Km al sur de Vista Hermosa, El Salvador
+26/12/16 17:28:55 13.492 -88.521  12 2.5 C  11 Km al sur de Vista Hermosa, El Salvador
