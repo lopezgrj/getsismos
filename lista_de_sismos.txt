@@ -13274,3 +13274,4 @@
 26/12/16 00:18:47 13.854 -91.277  29 3.2 C  13 Km al suroeste de San Jose, Guatemala
 26/12/16 00:50:03 13.711 -91.237  19 3.2 C  25 Km al sur de San Jose, Guatemala
 26/12/16 01:25:53 12.505 -87.884  43 2.5 C  49 Km al suroeste de Mechapa, Chinandega, Nicaragua
+26/12/16 05:01:28  9.111 -82.531  12 2.8 C  29 Km al norte de Cerro Punta, Panamá
