@@ -13294,3 +13294,4 @@
 26/12/16 11:54:30  8.846 -80.251 205 3.0 C  39 Km al norte de Penanome, Panamá
 26/12/16 22:08:08  8.286 -82.829  27 2.6 C   4 Km al noreste de Puerto Armuelles, Panamá
 26/12/16 22:16:32 10.119 -85.101  36 2.5 C  26 Km al noreste de Porvenir, Costa Rica
+26/12/16 22:30:44 11.557 -87.790  19 3.5 C 122 Km al suroeste de Poneloya, Nicaragua
