@@ -13295,3 +13295,5 @@
 26/12/16 22:08:08  8.286 -82.829  27 2.6 C   4 Km al noreste de Puerto Armuelles, Panamá
 26/12/16 22:16:32 10.119 -85.101  36 2.5 C  26 Km al noreste de Porvenir, Costa Rica
 26/12/16 22:30:44 11.557 -87.790  19 3.5 C 122 Km al suroeste de Poneloya, Nicaragua
+26/12/17 00:28:08 11.864 -86.799  34 0.0 2    0 al s roeste de El Transito, Nicaragua
+26/12/17 02:09:05 11.791 -87.253  22 2.7 A  67 Km al suroeste de El Transito, Nicaragua
