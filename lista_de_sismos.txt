@@ -13297,3 +13297,5 @@
 26/12/16 22:30:44 11.557 -87.790  19 3.5 C 122 Km al suroeste de Poneloya, Nicaragua
 26/12/17 00:28:08 11.864 -86.799  34 0.0 2    0 al s roeste de El Transito, Nicaragua
 26/12/17 02:09:05 11.791 -87.253  22 2.7 A  67 Km al suroeste de El Transito, Nicaragua
+26/12/17 00:28:04 11.861 -86.996  41 3.1 C  38 Km al suroeste de El Transito, Nicaragua
+26/12/17 03:21:58  4.391 -76.705   8 3.6 C 241 Km al suroeste de Medellin, Colombia
