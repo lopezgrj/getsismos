@@ -13291,3 +13291,5 @@
 26/12/16 19:37:46 14.939 -92.099  14 2.3 C  18 Km al norte de Tapachula, México
 26/12/16 19:42:57 14.448 -90.303   5 2.2 C  19 Km al norte de Cuilapa, Guatemala
 26/12/16 19:44:51 14.453 -90.312   7 1.2 C  20 Km al norte de Cuilapa, Guatemala
+26/12/16 11:54:30  8.846 -80.251 205 3.0 C  39 Km al norte de Penanome, Panamá
+26/12/16 22:08:08  8.286 -82.829  27 2.6 C   4 Km al noreste de Puerto Armuelles, Panamá
