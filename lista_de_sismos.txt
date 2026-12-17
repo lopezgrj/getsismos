@@ -13285,3 +13285,6 @@
 26/12/16 16:24:43 12.161 -88.047  28 2.6 C  90 Km al suroeste de Mechapa, Chinandega, Nicaragua
 26/12/16 17:23:48 13.493 -88.508   8 2.3 C  12 Km al sur de Vista Hermosa, El Salvador
 26/12/16 17:28:55 13.492 -88.521  12 2.5 C  11 Km al sur de Vista Hermosa, El Salvador
+26/12/16 17:23:48 13.493 -88.508   8 2.4 C  12 Km al sur de Vista Hermosa, El Salvador
+26/12/16 19:20:14  8.997 -82.147   3 3.1 C  39 Km al sur de Bocas del Toro, Panamá
+26/12/16 19:24:54  9.032 -82.171   1 3.1 C  35 Km al sur de Bocas del Toro, Panamá
