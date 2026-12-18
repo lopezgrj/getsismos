@@ -13309,3 +13309,8 @@
 26/12/17 19:16:27 11.700 -86.100 140 2.0 C  20 Km al suroeste de Volcán Mombacho, Nicaragua
 26/12/18 00:26:05 13.896 -89.399   5 2.1 C  20 Km al sureste de Santa Ana, El Salvador
 26/12/18 01:45:45  8.171 -84.275  18 3.5 C  89 Km al oeste de Playa Madrigal, Costa Rica
+26/12/18 03:03:31 12.624 -88.614  33 3.0 C  74 Km al sur de Delta del Rio Lempa, El Salvador
+26/12/18 03:39:03 13.965 -86.331   3 2.6 C  23 Km al oeste de Jalapa, Nueva Segovia, Nicaragua
+26/12/18 04:05:10  8.772 -82.982  25 2.0 C  25 Km al suroeste de La Tigra, Costa Rica
+26/12/18 06:23:22 13.078 -89.271  32 4.7 C  46 Km al sur de La Libertad, El Salvador
+26/12/18 07:27:20 13.670 -88.579   5 3.0 C  10 Km al noroeste de Vista Hermosa, El Salvador
