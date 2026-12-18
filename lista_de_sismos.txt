@@ -13315,3 +13315,4 @@
 26/12/18 06:23:22 13.078 -89.271  32 4.7 C  46 Km al sur de La Libertad, El Salvador
 26/12/18 07:27:20 13.670 -88.579   5 3.0 C  10 Km al noroeste de Vista Hermosa, El Salvador
 26/12/17 19:16:27 11.703 -86.139 139 2.0 C  20 Km al sureste de Diriamba, Nicaragua
+26/12/18 13:41:52 14.152 -93.169  15 4.7 C 109 Km al suroeste de El Gancho México
