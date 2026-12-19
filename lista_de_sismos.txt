@@ -13344,3 +13344,5 @@
 26/12/19 13:18:52 14.081 -93.063  11 3.9 C 102 Km al suroeste de El Gancho México
 26/12/19 15:33:02  4.554 -76.663  10 3.9 C 223 Km al suroeste de Medellin, Colombia
 26/12/19 16:34:06 13.601 -90.908   7 3.2 C  42 Km al suroeste de Iztapa, Guatemala
+26/12/19 16:59:17 14.319 -93.317   6 3.9 C 117 Km al oeste de El Gancho México
+26/12/19 17:10:05  8.311 -84.295   3 3.3 C  87 Km al oeste de Playa Madrigal, Costa Rica
