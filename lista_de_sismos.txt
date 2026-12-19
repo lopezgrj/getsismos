@@ -13330,3 +13330,4 @@
 26/12/19 01:29:16 14.095 -93.191  11 4.1 C 113 Km al suroeste de El Gancho México
 26/12/19 01:39:28 13.862 -92.002  36 3.7 C  45 Km al suroeste de Tulate, Guatemala
 26/12/19 01:42:58  7.442 -80.092   1 4.1 C  39 Km al norte de Tonosí, Panamá
+26/12/19 01:42:58  7.442 -80.092   1 4.0 C  39 Km al norte de Tonosí, Panamá
