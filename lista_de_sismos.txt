@@ -13342,3 +13342,4 @@
 26/12/19 09:31:24 14.454 -93.236  13 4.0 C 106 Km al oeste de El Gancho México
 26/12/19 12:33:57  9.609 -84.892   8 3.0 C  26 Km al oeste de Herradura, Costa Rica
 26/12/19 13:18:52 14.081 -93.063  11 3.9 C 102 Km al suroeste de El Gancho México
+26/12/19 15:33:02  4.554 -76.663  10 3.9 C 223 Km al suroeste de Medellin, Colombia
