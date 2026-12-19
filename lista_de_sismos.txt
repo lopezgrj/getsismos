@@ -13337,3 +13337,5 @@
 26/12/19 04:04:28  8.593 -82.782  22 1.8 C   6 Km al norte de Celmira, Panamá
 26/12/19 06:03:34 11.082 -87.098  28 3.4 C 100 Km al suroeste de Pochomil, Nicaragua
 26/12/19 06:03:34 11.027 -86.995  19 3.5 C  98 Km al suroeste de Casares, Nicaragua
+26/12/19 06:03:36 11.106 -86.968  70 3.5 C  90 Km al suroeste de Pochomil, Nicaragua
+26/12/19 07:16:51 12.579 -87.982  31 2.9 C  49 Km al suroeste de Punta Cosigüina, Nicaragua
