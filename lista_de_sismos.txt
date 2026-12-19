@@ -13319,3 +13319,4 @@
 26/12/18 16:05:25 14.063 -93.229   1 4.6 C 119 Km al suroeste de El Gancho México
 26/12/18 16:11:14 14.132 -93.105  11 5.3 C 103 Km al suroeste de El Gancho México
 26/12/18 17:39:17  7.260 -78.078   9 4.1 C 128 Km al sur de La Palma, Panamá
+26/12/18 22:12:29 13.812 -92.055  26 5.4 C  53 Km al suroeste de Tulate, Guatemala
