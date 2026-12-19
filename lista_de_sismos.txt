@@ -13339,3 +13339,4 @@
 26/12/19 06:03:34 11.027 -86.995  19 3.5 C  98 Km al suroeste de Casares, Nicaragua
 26/12/19 06:03:36 11.106 -86.968  70 3.5 C  90 Km al suroeste de Pochomil, Nicaragua
 26/12/19 07:16:51 12.579 -87.982  31 2.9 C  49 Km al suroeste de Punta Cosigüina, Nicaragua
+26/12/19 09:31:24 14.454 -93.236  13 4.0 C 106 Km al oeste de El Gancho México
