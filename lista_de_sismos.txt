@@ -13323,3 +13323,4 @@
 26/12/18 22:12:29 13.812 -92.055  26 5.3 C  53 Km al suroeste de Tulate, Guatemala
 26/12/18 22:56:45 13.822 -92.013  17 5.3 C  49 Km al suroeste de Tulate, Guatemala
 26/12/18 22:56:47 13.842 -91.997  39 5.6 C  47 Km al suroeste de Tulate, Guatemala
+26/12/18 23:42:51 13.800 -92.078  36 4.9 C  56 Km al suroeste de Tulate, Guatemala
