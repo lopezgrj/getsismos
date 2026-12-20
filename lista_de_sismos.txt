@@ -13351,3 +13351,4 @@
 26/12/19 23:48:15 12.361 -87.150  96 4.8 C  12 Km al oeste de Poneloya, Nicaragua
 26/12/19 23:48:15 12.361 -87.150  96 4.9 C  12 Km al oeste de Poneloya, Nicaragua
 26/12/20 02:59:15 12.525 -88.472  26 2.7 C  82 Km al suroeste de Playa El Cuco, El Salvador
+26/12/20 04:00:31  9.185 -78.307  37 4.4 C  42 Km al oeste de Ustupo, Panamá
