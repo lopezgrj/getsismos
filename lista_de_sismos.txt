@@ -13357,3 +13357,4 @@
 26/12/20 05:38:28 11.454 -86.923  23 3.1 C  58 Km al suroeste de Pochomil, Nicaragua
 26/12/20 06:35:34  8.514 -82.657  18 2.6 C  16 Km al norte de Celmira, Panamá
 26/12/20 08:33:50 13.273 -92.346  76 4.2 C 120 Km al suroeste de Tulate, Guatemala
+26/12/20 11:08:04  8.161 -84.344   8 3.3 C  97 Km al oeste de Playa Madrigal, Costa Rica
