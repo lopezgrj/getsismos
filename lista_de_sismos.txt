@@ -13349,3 +13349,4 @@
 26/12/19 21:10:03 11.882 -86.589  78 2.6 C  14 Km al noroeste de Masachapa, Nicaragua
 26/12/19 22:32:02 14.033 -93.235  12 3.8 C 121 Km al suroeste de El Gancho México
 26/12/19 23:48:15 12.361 -87.150  96 4.8 C  12 Km al oeste de Poneloya, Nicaragua
+26/12/19 23:48:15 12.361 -87.150  96 4.9 C  12 Km al oeste de Poneloya, Nicaragua
