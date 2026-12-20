@@ -13350,3 +13350,4 @@
 26/12/19 22:32:02 14.033 -93.235  12 3.8 C 121 Km al suroeste de El Gancho México
 26/12/19 23:48:15 12.361 -87.150  96 4.8 C  12 Km al oeste de Poneloya, Nicaragua
 26/12/19 23:48:15 12.361 -87.150  96 4.9 C  12 Km al oeste de Poneloya, Nicaragua
+26/12/20 02:59:15 12.525 -88.472  26 2.7 C  82 Km al suroeste de Playa El Cuco, El Salvador
