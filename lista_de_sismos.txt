@@ -13374,3 +13374,5 @@
 26/12/21 03:39:37 10.703 -84.948 125 3.2 C  36 Km al sureste de Cuatro Bocas, Costa Rica
 26/12/21 03:41:16 13.493 -88.116   5 2.1 A   7 Km al norte de San Miguel, El Salvador
 26/12/21 04:24:06 11.510 -86.889  21 2.5 C  51 Km al suroeste de Masachapa, Nicaragua
+26/12/21 08:26:14 12.948 -87.423   8 4.0 C   3 Km al noroeste de Desembocadura del Río Estero Real, Nicaragua
+26/12/21 08:32:47 12.938 -87.425   6 3.2 C   3 Km al noroeste de Desembocadura del Río Estero Real, Nicaragua
