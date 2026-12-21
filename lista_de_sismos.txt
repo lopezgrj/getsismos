@@ -13368,3 +13368,5 @@
 26/12/21 00:54:42  8.871 -85.258  20 3.3 A 107 Km al suroeste de Jacó, Costa Rica
 26/12/21 00:54:53  9.528 -84.804   8 2.6 C  21 Km al suroeste de Herradura, Costa Rica
 26/12/21 02:00:23 11.055 -86.938  54 3.0 C  91 Km al suroeste de Casares, Nicaragua
+26/12/21 02:00:23 11.076 -86.962  29 2.9 C  91 Km al suroeste de Casares, Nicaragua
+26/12/21 02:24:34 10.981 -87.085   5 2.6 C 108 Km al suroeste de Pochomil, Nicaragua
