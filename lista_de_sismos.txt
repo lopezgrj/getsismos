@@ -13377,3 +13377,4 @@
 26/12/21 08:26:14 12.948 -87.423   8 4.0 C   3 Km al noroeste de Desembocadura del Río Estero Real, Nicaragua
 26/12/21 08:32:47 12.938 -87.425   6 3.2 C   3 Km al noroeste de Desembocadura del Río Estero Real, Nicaragua
 26/12/21 10:28:17 12.664 -88.397  28 3.4 C  65 Km al suroeste de Playa El Cuco, El Salvador
+26/12/21 13:17:54 11.254 -87.017  31 4.2 C  80 Km al suroeste de Pochomil, Nicaragua
