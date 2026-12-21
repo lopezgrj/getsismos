@@ -13371,3 +13371,5 @@
 26/12/21 02:00:23 11.076 -86.962  29 2.9 C  91 Km al suroeste de Casares, Nicaragua
 26/12/21 02:24:34 10.981 -87.085   5 2.6 C 108 Km al suroeste de Pochomil, Nicaragua
 26/12/21 02:52:17 13.448 -90.233  27 3.1 C  42 Km al sur de Las Brisas, Guatemala
+26/12/21 03:39:37 10.703 -84.948 125 3.2 C  36 Km al sureste de Cuatro Bocas, Costa Rica
+26/12/21 03:41:16 13.493 -88.116   5 2.1 A   7 Km al norte de San Miguel, El Salvador
