@@ -13385,3 +13385,4 @@
 26/12/21 21:23:20 13.124 -89.284  28 2.8 C  40 Km al sur de La Libertad, El Salvador
 26/12/21 22:00:09 13.004 -88.954  40 2.7 C  31 Km al suroeste de Delta del Rio Lempa, El Salvador
 26/12/22 00:07:37  1.087 -82.956   5 4.4 A 342 Km al oeste de Pedernales, Ecuador
+26/12/22 01:05:58 14.227 -93.276   3 3.8 C 116 Km al oeste de El Gancho México
