@@ -13384,3 +13384,4 @@
 26/12/21 20:26:51 12.531 -88.089  29 2.5 C  60 Km al suroeste de Punta Cosigüina, Nicaragua
 26/12/21 21:23:20 13.124 -89.284  28 2.8 C  40 Km al sur de La Libertad, El Salvador
 26/12/21 22:00:09 13.004 -88.954  40 2.7 C  31 Km al suroeste de Delta del Rio Lempa, El Salvador
+26/12/22 00:07:37  1.087 -82.956   5 4.4 A 342 Km al oeste de Pedernales, Ecuador
