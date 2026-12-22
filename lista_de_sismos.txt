@@ -13389,3 +13389,4 @@
 26/12/22 04:25:18  7.602 -80.810   1 3.9 C  28 Km al oeste de Llano de Piedras, Panamá
 26/12/22 05:27:17 12.722 -87.238 152 2.5 C  16 Km al noroeste de Chinandega, Nicaragua
 26/12/22 05:27:17 12.705 -87.258 154 1.9 C  17 Km al noroeste de Chinandega, Nicaragua
+26/12/22 07:12:49 13.077 -87.531 212 2.6 C   9 Km al norte de Potosi, Cosiguina, Nicaragua
