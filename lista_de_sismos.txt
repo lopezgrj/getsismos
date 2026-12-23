@@ -13405,3 +13405,4 @@
 26/12/23 03:46:07 12.976 -89.031  28 3.1 C  38 Km al suroeste de Delta del Rio Lempa, El Salvador
 26/12/23 03:53:15  9.514 -84.523   7 3.5 C  16 Km al sureste de Jacó, Costa Rica
 26/12/23 06:56:36 10.238 -86.383  20 3.6 C  44 Km al oeste de Rosario, Costa Rica
+26/12/23 05:48:36 13.341 -89.681  42 2.2 C  32 Km al sureste de Acajutla, El Salvador
