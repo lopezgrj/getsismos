@@ -13400,3 +13400,4 @@
 26/12/22 17:13:14  8.327 -82.764  19 2.7 C   3 Km al norte de Olivo Civil, Panamá
 26/12/22 18:05:30 13.854 -89.688   5 1.9 C  16 Km al norte de Sonsonate, El Salvador
 26/12/22 18:20:41 10.990 -87.093  10 4.0 C 108 Km al suroeste de Pochomil, Nicaragua
+26/12/22 18:45:12  7.495 -80.355   3 4.9 C  14 Km al noreste de Tonosí, Panamá
