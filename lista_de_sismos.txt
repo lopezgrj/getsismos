@@ -13398,3 +13398,5 @@
 26/12/22 13:55:09  4.136 -78.102   6 4.3 C 365 Km al suroeste de Medellin, Colombia
 26/12/22 17:13:15  8.426 -82.764  21 2.3 C  11 Km al norte de Olivo Civil, Panamá
 26/12/22 17:13:14  8.327 -82.764  19 2.7 C   3 Km al norte de Olivo Civil, Panamá
+26/12/22 18:05:30 13.854 -89.688   5 1.9 C  16 Km al norte de Sonsonate, El Salvador
+26/12/22 18:20:41 10.990 -87.093  10 4.0 C 108 Km al suroeste de Pochomil, Nicaragua
