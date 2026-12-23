@@ -13412,3 +13412,4 @@
 26/12/23 14:27:54 11.217 -86.755  33 3.0 C  64 Km al suroeste de Casares, Nicaragua
 26/12/23 14:59:50 10.210 -84.373  61 2.5 C  25 Km al oeste de Vara Blanca, Costa Rica
 26/12/23 16:07:07  8.630 -83.077  17 3.1 C  28 Km al oeste de Paso Canoas, Costa Rica
+26/12/23 16:07:07  8.630 -83.077  17 3.2 C  28 Km al oeste de Paso Canoas, Costa Rica
