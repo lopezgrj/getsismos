@@ -13418,3 +13418,4 @@
 26/12/23 18:28:51  7.637 -80.421   3 4.0 C  16 Km al norte de Llano de Piedras, Panamá
 26/12/23 18:49:58 13.200 -91.056   5 3.0 C  82 Km al sur de Sipacate, Guatemala
 26/12/24 00:58:10 12.076 -86.128   5 2.1 A  10 Km al noreste de Ticuantepe, Nicaragua
+26/12/24 00:58:07 12.074 -86.247   8 1.8 C   7 Km al noroeste de Ticuantepe, Nicaragua
