@@ -13415,3 +13415,4 @@
 26/12/23 16:07:07  8.630 -83.077  17 3.2 C  28 Km al oeste de Paso Canoas, Costa Rica
 26/12/23 17:25:28  9.085 -82.186   5 2.6 C  29 Km al sur de Bocas del Toro, Panamá
 26/12/23 17:29:35 14.162 -93.144   2 3.8 C 106 Km al suroeste de El Gancho México
+26/12/23 18:28:51  7.637 -80.421   3 4.0 C  16 Km al norte de Llano de Piedras, Panamá
