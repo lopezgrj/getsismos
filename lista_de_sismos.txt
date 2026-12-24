@@ -13428,3 +13428,5 @@
 26/12/24 06:28:27 12.919 -88.930  35 2.7 C  39 Km al sur de Delta del Rio Lempa, El Salvador
 26/12/24 08:50:40 14.065 -92.179  38 3.8 C  38 Km al suroeste de Champerico, Guatemala
 26/12/23 16:21:19 14.927 -87.627   3 3.5 C   6 Km al noroeste de Las Lajas, Honduras
+26/12/24 09:59:16  7.448 -81.592  10 3.5 C  14 Km al norte de Isla de Coiba, Panamá
+26/12/24 10:05:20  9.020 -82.179   3 3.0 C  36 Km al sur de Bocas del Toro, Panamá
