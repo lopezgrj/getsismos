@@ -13419,3 +13419,4 @@
 26/12/23 18:49:58 13.200 -91.056   5 3.0 C  82 Km al sur de Sipacate, Guatemala
 26/12/24 00:58:10 12.076 -86.128   5 2.1 A  10 Km al noreste de Ticuantepe, Nicaragua
 26/12/24 00:58:07 12.074 -86.247   8 1.8 C   7 Km al noroeste de Ticuantepe, Nicaragua
+26/12/24 03:43:54 10.948 -86.447  10 2.0 C  55 Km al oeste de Caba Santa Elena, Costa Rica
