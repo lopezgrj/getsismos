@@ -13422,3 +13422,4 @@
 26/12/24 03:43:54 10.948 -86.447  10 2.0 C  55 Km al oeste de Caba Santa Elena, Costa Rica
 26/12/24 04:05:44 13.016 -89.029  29 2.4 C  34 Km al suroeste de Delta del Rio Lempa, El Salvador
 26/12/24 04:22:49 12.338 -89.076   6 2.8 C 106 Km al sur de Delta del Rio Lempa, El Salvador
+26/12/24 05:08:28 11.907 -86.756  57 3.1 C  17 Km al sur de El Transito, Nicaragua
