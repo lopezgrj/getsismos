@@ -13448,3 +13448,6 @@
 26/12/25 09:18:18 13.915 -93.210  15 4.7 C 126 Km al suroeste de El Gancho México
 26/12/25 09:23:58 12.468 -88.160  24 3.6 C  71 Km al suroeste de Punta Cosigüina, Nicaragua
 26/12/25 09:39:43  9.508 -84.892   7 3.1 C  30 Km al suroeste de Herradura, Costa Rica
+26/12/25 11:13:17 11.033 -86.637  20 3.7 C  73 Km al suroeste de El Astillero, Nicaragua
+26/12/25 12:16:33 14.053 -91.552  28 4.0 C   3 Km al noroeste de El Semillero, Guatemala
+26/12/25 14:37:47 12.248 -87.877  22 3.5 C  72 Km al suroeste de Jiquilillo, Nicaragua
