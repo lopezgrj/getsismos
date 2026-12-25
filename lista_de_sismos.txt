@@ -13437,3 +13437,4 @@
 26/12/24 16:54:58 12.292 -87.055  72 2.5 C   8 Km al suroeste de Las Penitas, Nicaragua
 26/12/24 17:23:44 11.715 -86.410  97 1.8 C   5 Km al noroeste de La Boquita, Nicaragua
 26/12/24 18:15:31 13.694 -89.023   6 2.4 C   5 Km al oeste de Candelaria, El Salvador
+26/12/24 20:17:21 14.646 -90.525   2 3.1 C   3 Km al norte de Guatemala, Guatemala
