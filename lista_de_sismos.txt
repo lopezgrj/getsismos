@@ -13447,3 +13447,4 @@
 26/12/25 07:13:24 10.943 -87.128  29 3.0 C 114 Km al suroeste de Pochomil, Nicaragua
 26/12/25 09:18:18 13.915 -93.210  15 4.7 C 126 Km al suroeste de El Gancho México
 26/12/25 09:23:58 12.468 -88.160  24 3.6 C  71 Km al suroeste de Punta Cosigüina, Nicaragua
+26/12/25 09:39:43  9.508 -84.892   7 3.1 C  30 Km al suroeste de Herradura, Costa Rica
