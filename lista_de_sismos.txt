@@ -13435,3 +13435,5 @@
 26/12/24 12:51:43  8.656 -83.204  14 3.4 C  40 Km al noroeste de Laurel, Costa Rica
 26/12/24 16:54:58 12.157 -87.163  60 2.8 C  27 Km al suroeste de Las Penitas, Nicaragua
 26/12/24 16:54:58 12.292 -87.055  72 2.5 C   8 Km al suroeste de Las Penitas, Nicaragua
+26/12/24 17:23:44 11.715 -86.410  97 1.8 C   5 Km al noroeste de La Boquita, Nicaragua
+26/12/24 18:15:31 13.694 -89.023   6 2.4 C   5 Km al oeste de Candelaria, El Salvador
