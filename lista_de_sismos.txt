@@ -13439,3 +13439,4 @@
 26/12/24 18:15:31 13.694 -89.023   6 2.4 C   5 Km al oeste de Candelaria, El Salvador
 26/12/24 20:17:21 14.646 -90.525   2 3.1 C   3 Km al norte de Guatemala, Guatemala
 26/12/24 21:06:38 13.203 -89.810  30 2.7 C  43 Km al sur de Acajutla, El Salvador
+26/12/25 01:17:51 14.450 -90.724 172 3.1 C  12 Km al sur de Antigua Guatemala, Guatemala
