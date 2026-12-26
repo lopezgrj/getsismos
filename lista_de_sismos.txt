@@ -13455,3 +13455,5 @@
 26/12/25 19:23:29 11.451 -86.660  25 2.7 C  39 Km al suroeste de Casares, Nicaragua
 26/12/25 17:25:40  7.690 -80.994   5 4.2 C  26 Km al noreste de Gobernadora, Veraguas, Panamá
 26/12/25 19:38:48 12.577 -88.182  32 3.1 C  65 Km al suroeste de Punta Cosigüina, Nicaragua
+26/12/25 20:15:54 12.083 -86.229   9 1.9 C   7 Km al norte de Ticuantepe, Nicaragua
+26/12/25 22:16:07 13.401 -90.171  35 2.9 C  42 Km al suroeste de Acajutla, El Salvador
