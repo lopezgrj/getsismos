@@ -13458,3 +13458,4 @@
 26/12/25 20:15:54 12.083 -86.229   9 1.9 C   7 Km al norte de Ticuantepe, Nicaragua
 26/12/25 22:16:07 13.401 -90.171  35 2.9 C  42 Km al suroeste de Acajutla, El Salvador
 26/12/25 23:05:53 13.918 -92.850  29 4.2 C  96 Km al suroeste de El Gancho México
+26/12/25 23:16:45 14.219 -92.522  10 3.3 C  48 Km al suroeste de El Gancho México
