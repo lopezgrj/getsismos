@@ -13453,3 +13453,5 @@
 26/12/25 14:37:47 12.248 -87.877  22 3.5 C  72 Km al suroeste de Jiquilillo, Nicaragua
 26/12/25 17:33:25 11.281 -87.011  23 2.8 C  78 Km al suroeste de Pochomil, Nicaragua
 26/12/25 19:23:29 11.451 -86.660  25 2.7 C  39 Km al suroeste de Casares, Nicaragua
+26/12/25 17:25:40  7.690 -80.994   5 4.2 C  26 Km al noreste de Gobernadora, Veraguas, Panamá
+26/12/25 19:38:48 12.577 -88.182  32 3.1 C  65 Km al suroeste de Punta Cosigüina, Nicaragua
