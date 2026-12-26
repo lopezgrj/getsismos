@@ -13469,3 +13469,4 @@
 26/12/26 09:13:30 12.755 -88.570  34 4.1 C  62 Km al sureste de Delta del Rio Lempa, El Salvador
 26/12/26 10:06:56 12.753 -91.306   1 4.2 C 131 Km al sur de San Jose, Guatemala
 26/12/26 13:27:23 12.029 -86.447 152 3.0 C  16 Km al oeste de El Crucero, Nicaragua
+26/12/26 13:27:21 11.982 -86.439 172 3.1 C  14 Km al oeste de El Crucero, Nicaragua
