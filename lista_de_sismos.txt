@@ -13488,3 +13488,4 @@
 26/12/27 08:15:52 13.219 -90.011  62 2.9 A  46 Km al suroeste de Acajutla, El Salvador
 26/12/27 08:15:48 13.127 -90.152  13 3.1 C  62 Km al suroeste de Acajutla, El Salvador
 26/12/27 09:02:08  8.248 -83.388   8 3.0 C  26 Km al sureste de Playa Madrigal, Costa Rica
+26/12/27 09:47:14 15.634 -93.817  46 4.8 C  33 Km al suroeste de Buenavista, México
