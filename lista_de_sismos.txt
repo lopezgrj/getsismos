@@ -13472,3 +13472,4 @@
 26/12/26 13:27:21 11.982 -86.439 172 3.1 C  14 Km al oeste de El Crucero, Nicaragua
 26/12/26 16:51:35 10.503 -86.155  21 2.9 C  27 Km al noroeste de Rosario, Costa Rica
 26/12/26 18:01:36 10.726 -86.944   0 3.8 A 110 Km al oeste de Caba Santa Elena, Costa Rica
+26/12/26 18:01:35 10.592 -87.058  13 3.8 C 120 Km al oeste de Rosario, Costa Rica
