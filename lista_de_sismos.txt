@@ -13475,3 +13475,4 @@
 26/12/26 18:01:35 10.592 -87.058  13 3.8 C 120 Km al oeste de Rosario, Costa Rica
 26/12/26 18:41:59 10.392 -86.320   5 3.9 C  37 Km al oeste de Rosario, Costa Rica
 26/12/26 18:41:58 10.347 -86.343   5 3.9 C  38 Km al oeste de Rosario, Costa Rica
+26/12/26 19:34:35 13.317 -89.995  29 2.9 C  35 Km al suroeste de Acajutla, El Salvador
