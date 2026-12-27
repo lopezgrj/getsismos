@@ -13486,3 +13486,4 @@
 26/12/27 02:40:38  8.971 -82.097   2 3.2 C  44 Km al sureste de Bocas del Toro, Panamá
 26/12/27 03:18:50 13.269 -90.347   7 3.2 C  62 Km al sur de Las Brisas, Guatemala
 26/12/27 08:15:52 13.219 -90.011  62 2.9 A  46 Km al suroeste de Acajutla, El Salvador
+26/12/27 08:15:48 13.127 -90.152  13 3.1 C  62 Km al suroeste de Acajutla, El Salvador
