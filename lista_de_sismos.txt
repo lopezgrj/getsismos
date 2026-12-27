@@ -13478,3 +13478,4 @@
 26/12/26 19:34:35 13.317 -89.995  29 2.9 C  35 Km al suroeste de Acajutla, El Salvador
 26/12/26 19:39:32 12.460 -87.892  29 2.4 C  53 Km al suroeste de Mechapa, Chinandega, Nicaragua
 26/12/26 19:52:56 13.452 -88.326   8 2.2 C  16 Km al noreste de Usulután, El Salvador
+26/12/26 20:41:45 14.425 -91.589  85 3.6 C  15 Km al suroeste de Mazatenango, Guatemala
