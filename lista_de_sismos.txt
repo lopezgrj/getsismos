@@ -13513,3 +13513,4 @@
 26/12/28 15:24:08 10.912 -87.002  29 3.3 C 108 Km al suroeste de Casares, Nicaragua
 26/12/28 16:37:28 12.881 -90.367   6 3.4 C  98 Km al suroeste de Acajutla, El Salvador
 26/12/28 16:49:11 14.438 -90.320   8 3.6 A  18 Km al norte de Cuilapa, Guatemala
+26/12/28 16:49:11 14.425 -90.316   5 3.6 C  17 Km al norte de Cuilapa, Guatemala
