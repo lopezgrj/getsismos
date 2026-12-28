@@ -13501,3 +13501,4 @@
 26/12/27 22:21:50 14.429 -93.238   8 3.7 C 107 Km al oeste de El Gancho México
 26/12/27 23:14:00 12.927 -88.087  37 2.5 C  28 Km al sur de Playa El Cuco, El Salvador
 26/12/28 00:09:06  8.246 -84.212  20 4.6 C  80 Km al oeste de Playa Madrigal, Costa Rica
+26/12/28 01:42:50 10.931 -86.460  10 3.1 C  56 Km al oeste de Caba Santa Elena, Costa Rica
