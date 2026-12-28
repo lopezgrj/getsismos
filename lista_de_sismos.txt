@@ -13503,3 +13503,4 @@
 26/12/28 00:09:06  8.246 -84.212  20 4.6 C  80 Km al oeste de Playa Madrigal, Costa Rica
 26/12/28 01:42:50 10.931 -86.460  10 3.1 C  56 Km al oeste de Caba Santa Elena, Costa Rica
 26/12/28 04:31:29 12.937 -89.146  36 3.0 C  49 Km al suroeste de Delta del Rio Lempa, El Salvador
+26/12/28 11:07:53 11.313 -87.098  17 2.9 C  82 Km al suroeste de Pochomil, Nicaragua
