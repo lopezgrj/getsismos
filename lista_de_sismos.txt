@@ -13502,3 +13502,4 @@
 26/12/27 23:14:00 12.927 -88.087  37 2.5 C  28 Km al sur de Playa El Cuco, El Salvador
 26/12/28 00:09:06  8.246 -84.212  20 4.6 C  80 Km al oeste de Playa Madrigal, Costa Rica
 26/12/28 01:42:50 10.931 -86.460  10 3.1 C  56 Km al oeste de Caba Santa Elena, Costa Rica
+26/12/28 04:31:29 12.937 -89.146  36 3.0 C  49 Km al suroeste de Delta del Rio Lempa, El Salvador
