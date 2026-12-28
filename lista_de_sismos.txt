@@ -13509,3 +13509,5 @@
 26/12/28 13:42:15 14.022 -91.470  35 3.5 C   6 Km al norte de El Semillero, Guatemala
 26/12/28 13:48:11 12.773 -90.352   2 5.5 C 107 Km al suroeste de Acajutla, El Salvador
 26/12/28 14:19:47 11.085 -86.704  27 3.2 C  72 Km al suroeste de Huehuete, Nicaragua
+26/12/28 13:48:12 12.816 -90.296   7 5.5 C 100 Km al suroeste de Acajutla, El Salvador
+26/12/28 15:24:08 10.912 -87.002  29 3.3 C 108 Km al suroeste de Casares, Nicaragua
