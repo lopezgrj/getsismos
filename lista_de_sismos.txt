@@ -13530,3 +13530,4 @@
 26/12/29 07:16:47 13.109 -89.658  24 3.7 C  55 Km al suroeste de La Libertad, El Salvador
 26/12/29 09:32:29 13.792 -90.809   5 3.4 A  19 Km al suroeste de Iztapa, Guatemala
 26/12/29 09:32:19 13.572 -91.549  50 3.6 C  49 Km al suroeste de Tecojate, Guatemala
+26/12/29 07:26:57 13.572 -87.780   7 2.9 C  28 Km al norte de La Union, El Salvador
