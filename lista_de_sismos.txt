@@ -13541,3 +13541,4 @@
 26/12/29 20:19:18 11.434 -85.621  18 2.5 A   6 Km al sureste de San Jose del Sur, Nicaragua
 26/12/29 20:19:20 11.577 -85.820  10 2.5 C  14 Km al norte de San Jorge, Nicaragua
 26/12/29 20:44:37 10.360 -83.299   4 3.2 C   8 Km al noreste de Parismina, Costa Rica
+26/12/29 21:19:53 16.649 -95.273  45 4.5 C  53 Km al norte de Salina Cruz, México
