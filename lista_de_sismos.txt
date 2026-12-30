@@ -13552,3 +13552,5 @@
 26/12/30 00:19:39 14.008 -90.789  96 2.8 A  12 Km al noroeste de Iztapa, Guatemala
 26/12/30 00:03:43 14.429 -90.304   2 2.9 C  17 Km al norte de Cuilapa, Guatemala
 26/12/30 00:19:34 13.629 -91.032   5 3.2 C  36 Km al sur de Sipacate, Guatemala
+26/12/30 02:58:06 14.432 -90.292   2 3.0 C  17 Km al norte de Cuilapa, Guatemala
+26/12/30 03:02:50 14.013 -91.547  32 3.6 C   4 Km al suroeste de El Semillero, Guatemala
