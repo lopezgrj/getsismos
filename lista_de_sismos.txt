@@ -13539,3 +13539,4 @@
 26/12/29 20:03:26 14.423 -90.310   5 2.7 C  16 Km al norte de Cuilapa, Guatemala
 26/12/29 20:13:49 14.425 -90.299   3 2.8 C  16 Km al norte de Cuilapa, Guatemala
 26/12/29 20:19:18 11.434 -85.621  18 2.5 A   6 Km al sureste de San Jose del Sur, Nicaragua
+26/12/29 20:19:20 11.577 -85.820  10 2.5 C  14 Km al norte de San Jorge, Nicaragua
