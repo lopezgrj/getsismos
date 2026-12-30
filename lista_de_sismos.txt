@@ -13555,3 +13555,4 @@
 26/12/30 02:58:06 14.432 -90.292   2 3.0 C  17 Km al norte de Cuilapa, Guatemala
 26/12/30 03:02:50 14.013 -91.547  32 3.6 C   4 Km al suroeste de El Semillero, Guatemala
 26/12/30 03:34:32 14.487 -92.970  19 4.1 C  77 Km al oeste de El Gancho México
+26/12/30 07:13:25  1.333 -78.171 162 4.1 A 170 Km al norte de Esmeraldas, Ecuador
