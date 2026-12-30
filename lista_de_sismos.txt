@@ -13532,3 +13532,4 @@
 26/12/29 09:32:19 13.572 -91.549  50 3.6 C  49 Km al suroeste de Tecojate, Guatemala
 26/12/29 07:26:57 13.572 -87.780   7 2.9 C  28 Km al norte de La Union, El Salvador
 26/12/29 18:54:37 14.451 -88.730   4 3.0 C  22 Km al suroeste de Gracias, Lempira, Honduras
+26/12/29 19:22:48 15.710 -95.342  10 3.1 C  54 Km al sur de Salina Cruz, México
