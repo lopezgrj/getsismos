@@ -13544,3 +13544,4 @@
 26/12/29 21:19:53 16.649 -95.273  45 4.5 C  53 Km al norte de Salina Cruz, México
 26/12/29 21:56:36  7.659 -80.646   5 3.9 C   9 Km al oeste de Llano de Piedras, Panamá
 26/12/29 22:09:16 12.538 -87.746  52 2.6 C  37 Km al suroeste de Mechapa, Chinandega, Nicaragua
+26/12/29 22:17:29 13.019 -91.303  54 3.3 C 102 Km al sur de San Jose, Guatemala
