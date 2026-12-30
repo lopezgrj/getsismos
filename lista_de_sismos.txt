@@ -13557,3 +13557,4 @@
 26/12/30 03:34:32 14.487 -92.970  19 4.1 C  77 Km al oeste de El Gancho México
 26/12/30 07:13:25  1.333 -78.171 162 4.1 A 170 Km al norte de Esmeraldas, Ecuador
 26/12/30 09:59:53 13.643 -90.894  28 3.2 C  37 Km al suroeste de Iztapa, Guatemala
+26/12/30 11:16:50 12.526 -88.274  31 3.2 C  74 Km al sur de Playa El Cuco, El Salvador
