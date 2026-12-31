@@ -13566,3 +13566,5 @@
 26/12/31 01:17:07 12.974 -90.387   5 2.9 A  91 Km al suroeste de Acajutla, El Salvador
 26/12/31 01:17:05 12.880 -90.375  10 3.0 C  98 Km al suroeste de Acajutla, El Salvador
 26/12/31 01:51:05  8.328 -82.887   7 4.4 C   7 Km al noroeste de Puerto Armuelles, Panamá
+26/12/31 01:51:05  8.328 -82.887   7 4.5 C   7 Km al noroeste de Puerto Armuelles, Panamá
+26/12/31 02:56:07 13.149 -89.611  27 2.8 C  48 Km al suroeste de La Libertad, El Salvador
