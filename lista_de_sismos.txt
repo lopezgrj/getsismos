@@ -13586,3 +13586,4 @@
 27/01/01 01:08:10 14.015 -86.276   1 2.5 C  19 Km al noroeste de Jalapa, Nueva Segovia, Nicaragua
 27/01/01 03:11:13 14.295 -93.579  11 4.6 C 146 Km al suroeste de Mapastepec, México
 27/01/01 04:47:43  8.773 -83.084  48 3.1 C  35 Km al suroeste de La Tigra, Costa Rica
+27/01/01 05:11:15 13.324 -89.592  45 3.1 A  34 Km al suroeste de La Libertad, El Salvador
