@@ -13592,3 +13592,4 @@
 27/01/01 07:00:44 10.939 -86.611  13 3.2 C  72 Km al oeste de Caba Santa Elena, Costa Rica
 27/01/01 12:02:57 12.135 -86.711  83 2.1 C   9 Km al sureste de Puerto Sandino, Nicaragua
 27/01/01 13:00:28 10.936 -86.948  29 3.7 C 102 Km al suroeste de Casares, Nicaragua
+27/01/01 14:07:49  6.299 -82.678  30 4.8 C 144 Km al suroeste de Isla Jicarón, Panamá
