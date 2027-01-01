@@ -13589,3 +13589,4 @@
 27/01/01 05:11:15 13.324 -89.592  45 3.1 A  34 Km al suroeste de La Libertad, El Salvador
 27/01/01 05:11:13 13.215 -89.658  32 3.2 C  46 Km al sureste de Acajutla, El Salvador
 27/01/01 05:35:12 12.917 -87.443  10 2.6 C   5 Km al oeste de Desembocadura del Río Estero Real, Nicaragua
+27/01/01 07:00:44 10.939 -86.611  13 3.2 C  72 Km al oeste de Caba Santa Elena, Costa Rica
