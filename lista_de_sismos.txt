@@ -13583,3 +13583,4 @@
 26/12/31 18:51:36 11.652 -86.030   8 1.5 C  21 Km al sur de Volcán Mombacho, Nicaragua
 26/12/31 20:13:01 11.531 -88.460  71 3.3 C 173 Km al suroeste de Jiquilillo, Nicaragua
 26/12/31 20:51:54 12.818 -87.171 191 2.7 C   6 Km al sur de Puerto Morazán, Nicaragua
+27/01/01 01:08:10 14.015 -86.276   1 2.5 C  19 Km al noroeste de Jalapa, Nueva Segovia, Nicaragua
