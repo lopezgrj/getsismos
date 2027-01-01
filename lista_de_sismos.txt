@@ -13576,3 +13576,5 @@
 26/12/31 09:26:24 12.801 -87.180 173 2.4 C   8 Km al sur de Puerto Morazán, Nicaragua
 26/12/31 14:15:38 11.371 -87.072  18 2.9 C  76 Km al suroeste de Masachapa, Nicaragua
 26/12/31 17:41:36 16.809 -85.518   5 4.1 C 110 Km al noreste de Trujillo, Honduras
+26/12/31 18:17:32 11.923 -86.446  73 2.5 C  17 Km al suroeste de El Crucero, Nicaragua
+26/12/31 18:31:44 11.658 -86.029  10 2.3 C  20 Km al sur de Volcán Mombacho, Nicaragua
