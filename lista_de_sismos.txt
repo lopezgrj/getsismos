@@ -13603,3 +13603,4 @@
 27/01/02 03:38:53  8.304 -82.782   8 2.0 C   1 Km al sureste de Manglares de Majagual, Panamá
 27/01/02 05:51:37 12.838 -88.642  36 3.5 C  51 Km al sureste de Delta del Rio Lempa, El Salvador
 27/01/02 07:55:26 12.830 -90.377   1 3.5 C 103 Km al suroeste de Acajutla, El Salvador
+27/01/02 07:55:28 12.846 -90.405  20 3.5 C 103 Km al suroeste de Acajutla, El Salvador
