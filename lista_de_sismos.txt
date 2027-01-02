@@ -13601,3 +13601,4 @@
 27/01/02 02:22:21  9.579 -83.119   7 3.0 C  46 Km al sur de Puerto Limón, Costa Rica
 27/01/02 03:31:42 13.287 -90.022  24 2.6 C  39 Km al suroeste de Acajutla, El Salvador
 27/01/02 03:38:53  8.304 -82.782   8 2.0 C   1 Km al sureste de Manglares de Majagual, Panamá
+27/01/02 05:51:37 12.838 -88.642  36 3.5 C  51 Km al sureste de Delta del Rio Lempa, El Salvador
